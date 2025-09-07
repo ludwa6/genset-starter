@@ -1,0 +1,12 @@
+{
+  "databases": {
+    "genset": {
+      "tables": {
+        "business_capabilities": {"label_column": "name"},
+        "processes": {"label_column": "name"},
+        "applications": {"label_column": "name"},
+        "data_objects": {"label_column": "name"}
+      }
+    }
+  }
+}
